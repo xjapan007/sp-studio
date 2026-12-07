@@ -1,0 +1,21 @@
+{
+  "name": "SP Studio",
+  "short_name": "SP Studio",
+  "description": "Séparation de pistes et MIDI, mastering et platines DJ avec cours.",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121117",
+  "theme_color": "#121117",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Séparation et MIDI", "url": "./index.html#separation" },
+    { "name": "Mastering", "url": "./index.html#mastering" },
+    { "name": "Platines DJ", "url": "./index.html#platines" }
+  ]
+}
